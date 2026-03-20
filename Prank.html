@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Important Question 😳</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      margin-top: 100px;
+    }
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      margin: 10px;
+      position: absolute;
+    }
+    #yes {
+      position: static;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Crush mo ba ako? 😳</h1>
+
+<button id="yes" onclick="yesClick()">Yes 💖</button>
+<button id="no">No 😅</button>
+
+<script>
+const noBtn = document.getElementById("no");
+
+noBtn.addEventListener("mouseover", () => {
+  const x = Math.random() * window.innerWidth - 100;
+  const y = Math.random() * window.innerHeight - 50;
+
+  noBtn.style.left = x + "px";
+  noBtn.style.top = y + "px";
+});
+
+function yesClick() {
+  alert("Ayyyieee 😍 alam ko na eh!");
+}
+</script>
+
+</body>
+</html>
